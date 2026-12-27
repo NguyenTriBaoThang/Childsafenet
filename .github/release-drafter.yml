@@ -3,18 +3,21 @@ tag-template: "v$NEXT_PATCH_VERSION"
 
 categories:
   - title: "🚀 Features"
-    labels:
-      - feature
+    when:
+      labels:
+        - feature
 
   - title: "🐛 Fixes"
-    labels:
-      - bug
+    when:
+      labels:
+        - bug
 
   - title: "📚 Documentation"
-    labels:
-      - docs
+    when:
+      labels:
+        - docs
 
-change-template: "- $TITLE (#$NUMBER)"
+change-template: "- $CHANGE_TITLE ($CHANGE_REFERENCE)"
 
 template: |
   ## Changes
